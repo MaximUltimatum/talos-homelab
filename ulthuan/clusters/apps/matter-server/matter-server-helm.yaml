@@ -36,7 +36,7 @@ spec:
           matter-server:
             image:
               repository: ghcr.io/matter-js/matterjs-server
-              tag: 1.6.0
+              tag: 1.6.1
             args:
               - --storage-path=/data
               - --enable-test-net-dcl
