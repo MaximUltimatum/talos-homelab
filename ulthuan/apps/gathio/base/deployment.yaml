@@ -29,7 +29,7 @@ spec:
           emptyDir: {}
       initContainers:
         - name: render-config
-          image: alpine:3.24
+          image: alpine:3.25
           env:
             - name: SMTP_HOST
               valueFrom:
