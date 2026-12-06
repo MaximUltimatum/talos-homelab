@@ -36,7 +36,7 @@ spec:
           app:
             image:
               repository: ghcr.io/louislam/uptime-kuma
-              tag: 2.5.12
+              tag: 2.5.13
               pullPolicy: IfNotPresent
             command:
               - node
