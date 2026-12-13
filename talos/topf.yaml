@@ -5,7 +5,7 @@ talosVersion: v1.14.4
 schematicId: '@schematic.yaml.tpl'
 nodes:
     - host: teclis
-      ip: 192.168.4.74
+      ip: 192.168.4.70
       role: control-plane
     - host: eltharion
       ip: 192.168.4.72
@@ -17,7 +17,7 @@ nodes:
       ip: 192.168.4.71
       role: worker
     - host: imrik
-      ip: 192.168.4.70
+      ip: 192.168.4.74
       role: worker
     - host: aislinn
       ip: 192.168.4.73
@@ -26,7 +26,7 @@ nodes:
       ip: 192.168.4.77
       role: worker
 data:
-    tsAuthkey: ENC[AES256_GCM,data:9YdGJwBNHW+s3RdimAc8rRPNnBUyW/XraliHaBErc7AXcEMo6tNvyAFWsnTlJd1cQjzeuM4AyuKbwKjSuQ==,iv:hVjr6GG8+LyU3rPDdVcwjeIhuM+onWNJu4aEfjFcQH8=,tag:wqNwU0Bla83vc3/q6Q7JKA==,type:str]
+    tsAuthkey: ENC[AES256_GCM,data:5h22ehQoRsl7kP6QueJdqDXdYv5Ax9OI3JM2b/+GOn//I5GqQkXvOFu+yfmyafNuX+A8gX1Kw7gbrRGbgg==,iv:wSz8s5VrOh4OiiULdKUI0ES+7CGxhV9SNPl4iJ8N3OI=,tag:eGtkvrHBiiEeM3OY1rsGQw==,type:str]
 sops:
     age:
         - enc: |
@@ -39,6 +39,6 @@ sops:
             -----END AGE ENCRYPTED FILE-----
           recipient: age1ua9hwkg2ucu4ds2279zzfz7jwcdkat3tnsag2rerymrcr8pp5gpsyhgrx3
     encrypted_regex: ^(data|stringData)$
-    lastmodified: "2026-10-25T03:07:40Z"
-    mac: ENC[AES256_GCM,data:vf04Dush48YmCpgREklRFp1QG6a0NJk/Yp+i1XdkHbAjcTaGKDESO6uqa7TjJQuguoLjaQQ+NiF8tqppGaqwh2X5a+8W3oNOcGdgCv5UQFxcPi2hFylnHHf5+7lO3IyuMS+et2Hx9XNBnqba9BTj/fbRr7SF0u2cMLeICvDe3qI=,iv:ARVZ94K1MVYnxqdcGJ6t7CDC1u9AJC2JzKLFORcAF90=,tag:Edib8CfNLsfolwFptb1IZA==,type:str]
+    lastmodified: "2026-12-13T18:43:34Z"
+    mac: ENC[AES256_GCM,data:eV6fy3SpqdZ7+rCIhBHsqZUODHdavrXNpSllqenL34ytujOELBglOiks9QFzQEewTrv0AYVqFLzid7TwFQrbpBSqzHMt6uoduNBk0Fj4c7OVgp1Eo76heEkHsw/MphCUI/fROsGt4b9zdGPV4HJfyfcRB8eC8XP1Clijh7NCv98=,iv:X11m4YNlUgTzXKzFzrkRm+0pPwg5HUA00twVyuPsShY=,tag:QZZW2+1m5jdD+k4zcciGEA==,type:str]
     version: 3.13.3
