@@ -26,7 +26,7 @@ nodes:
       ip: 192.168.4.77
       role: worker
 data:
-    tsAuthkey: ENC[AES256_GCM,data:5h22ehQoRsl7kP6QueJdqDXdYv5Ax9OI3JM2b/+GOn//I5GqQkXvOFu+yfmyafNuX+A8gX1Kw7gbrRGbgg==,iv:wSz8s5VrOh4OiiULdKUI0ES+7CGxhV9SNPl4iJ8N3OI=,tag:eGtkvrHBiiEeM3OY1rsGQw==,type:str]
+    tsAuthkey: ENC[AES256_GCM,data:jFEgZSwWuWy3NXYa3sZSoHG68ObIRhaCCQdviZ1Pd8ehRvpaNf/UkfHs5P0cLbyUP6+uC+YrJdfBapRdJXo=,iv:nNSQnzklCf8XsyXUpaA7QZdhkSfTp1yhF8z9veDgL74=,tag:NS/pgrGp7B1F0boFbGG2BA==,type:str]
 sops:
     age:
         - enc: |
@@ -39,6 +39,6 @@ sops:
             -----END AGE ENCRYPTED FILE-----
           recipient: age1ua9hwkg2ucu4ds2279zzfz7jwcdkat3tnsag2rerymrcr8pp5gpsyhgrx3
     encrypted_regex: ^(data|stringData)$
-    lastmodified: "2026-12-13T18:43:34Z"
-    mac: ENC[AES256_GCM,data:eV6fy3SpqdZ7+rCIhBHsqZUODHdavrXNpSllqenL34ytujOELBglOiks9QFzQEewTrv0AYVqFLzid7TwFQrbpBSqzHMt6uoduNBk0Fj4c7OVgp1Eo76heEkHsw/MphCUI/fROsGt4b9zdGPV4HJfyfcRB8eC8XP1Clijh7NCv98=,iv:X11m4YNlUgTzXKzFzrkRm+0pPwg5HUA00twVyuPsShY=,tag:QZZW2+1m5jdD+k4zcciGEA==,type:str]
+    lastmodified: "2026-12-13T19:04:33Z"
+    mac: ENC[AES256_GCM,data:AoUXZsjVTMI//4j/8N2ZzeUskN8IVsgKdnznjd4sAgsJjXqan/5095sbikqEJ1MoF10vsAK/iDlJF2fJYSLg9AcJXWlQW1B738Tg+WGwv4mpug6AiblM9v2lTdZ8lhUCtoW9iQhlYizZVJoGKcm3TFoUO2trWRO7YcRXPr70E9E=,iv:JP3yN5rK9z9wnjzmrREGFHx7bGpTnooyn+aR58oJNUY=,tag:IM8YaJHkaSXOT3JT90w/vQ==,type:str]
     version: 3.13.3
