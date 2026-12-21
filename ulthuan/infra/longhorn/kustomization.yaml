@@ -4,7 +4,5 @@ kind: Kustomization
 namespace: longhorn-system
 resources:
 - service.yaml
-- nfs-backup-target.yaml
 - nfs-nobackup-target.yaml
-- restic-backup-cronjob.yaml
-- sealed-restic-backup-creds.yaml
+- sealed-garage-backup-creds.yaml
