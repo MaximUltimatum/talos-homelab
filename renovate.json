@@ -20,5 +20,13 @@
       "/.*-helm\\.yaml$/",
       "/.*-helm\\.yml$/"
     ]
-  }
+  },
+  "packageRules": [
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["getmeili/meilisearch"],
+      "enabled": false,
+      "description": "Pinned by Karakeep — bump manually when upgrading Karakeep"
+    }
+  ]
 }

@@ -13,6 +13,8 @@ spec:
         app: meilisearch
     spec:
       containers:
+        # NOTE: pinned - only upgrade Meilisearch together with Karakeep
+        # (each Karakeep release supports a specific Meilisearch version)
         - name: meilisearch
           image: getmeili/meilisearch:v1.11.1
           env:
