@@ -12,3 +12,4 @@ resources:
 - mealie-cert.yml
 - booklore-cert.yaml
 - actual-cert.yaml
+- garage-cert.yaml
