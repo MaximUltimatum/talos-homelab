@@ -1,0 +1,18 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  annotations:
+    sealedsecrets.bitnami.com/cluster-wide: "true"
+  name: cloudflare-ddns-token
+  namespace: ddns
+spec:
+  encryptedData:
+    api-token: AgAoPjoQbtBUPmFHIOzK8WwU4JGiXBrxfidLNbyxcb0SPdtXmnM/LBkZONOxKB/WUy44aveOu4+x12nQXR0R5ajDQXC90yTaUvASaOkmqIgPuGp7zNmNoBm2n2u5gUYN3q8XbsM/Uh+OwPRg+B7uRIlpDvv3PU/6pn1GGFHtc21zp/cnK9OzPT9niwbzk4Ek/f9Xv5JbpWw25wQLxB/ocGSG5K0oBnUdXV8JDFTFc+rHR7XT01eBUxbhw0YsjZfzT/7fVmdq/S19Iup6pxSM1NnH3J6JvYTZzCB3W4KEBvCpDsyODCE1Ia/NO1DXgWyk3uLSe7bMHJEK1HBB9cHTKJSFwnD7UPjDbWv4+H9ye5oR3J9N4xcAsy+Vq9oJxLhRWQf82dORDMPXWQ5C+fc4CWLPFA10ndxAfPE4yfQrAP/j4zkYktMZaly5LKEdlE3+gYkBimUW6AYD5ZRYBpd8Kk2uigzQwmz6DGU81CTSceesfxf3Fh2a7XZsD9UHBnHNkmr9IFUsCAPrBXfq2t7qraCiVZ3LPMQZ8ERGot+BzTw+7jWiU6Jifjfh4LLd9nPKlZm4Vz1k8nk3pMxZIlLkgx82NWY4uDMGaBbXoumIwPIvph0eL9YryUedB+FOSQUuC4iknvppK4z5pHOVtJdIFu6SMSCVU6mD8X5KENqEtfE+63rgyUyNrPpkQl0664VS1tZ55VFFyLPDTktBbEg2aguZaU/ucx3i6W665KgTyP7E7gttRzkY3TTaB6lZ6EQLEz+RE3P8yg==
+  template:
+    metadata:
+      annotations:
+        sealedsecrets.bitnami.com/cluster-wide: "true"
+      name: cloudflare-ddns-token
+      namespace: ddns
+    type: Opaque

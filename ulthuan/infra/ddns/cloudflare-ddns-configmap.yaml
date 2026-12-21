@@ -1,0 +1,33 @@
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloudflare-ddns-config
+  labels:
+    app: cloudflare-ddns
+data:
+  # Legacy config.json mode: the app substitutes any env var starting with
+  # CF_DDNS_ into this file at startup (see docs/legacy-config.md upstream).
+  # The real API token lives in the cloudflare-ddns-token Secret; zone_id is
+  # not sensitive and can be filled in here before committing.
+  config.json: |
+    {
+      "cloudflare": [
+        {
+          "authentication": {
+            "api_token": "${CF_DDNS_API_TOKEN}"
+          },
+          "zone_id": "f346bd15673f93c330fa806fcaf4e329",
+          "subdomains": [
+            {
+              "name": "@",
+              "proxied": false
+            }
+          ]
+        }
+      ],
+      "a": true,
+      "aaaa": false,
+      "purgeUnknownRecords": false,
+      "ttl": 300
+    }

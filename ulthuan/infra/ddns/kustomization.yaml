@@ -1,0 +1,8 @@
+---
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: ddns
+resources:
+- sealed-cloudflare-ddns-token.yaml
+- cloudflare-ddns-configmap.yaml
+- cloudflare-ddns-deployment.yaml
