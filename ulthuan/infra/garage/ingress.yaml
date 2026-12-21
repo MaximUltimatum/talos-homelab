@@ -20,5 +20,5 @@ spec:
                   number: 3900
   tls:
     - hosts:
-        - s3.maximstroud.de
+        - obj.maximstroud.de
       secretName: maximstroud.de-cert
