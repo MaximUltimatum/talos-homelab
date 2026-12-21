@@ -6,3 +6,4 @@ resources:
 - service.yaml
 - nfs-nobackup-target.yaml
 - sealed-garage-backup-creds.yaml
+- sealed-jack-s3-backup-credentials.yaml
