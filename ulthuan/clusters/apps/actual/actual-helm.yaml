@@ -38,10 +38,10 @@ spec:
       retries: 3
   values:
     controllers:
-      *app:
+      *app :
         strategy: Recreate
         containers:
-          *app:
+          *app :
             image:
               repository: docker.io/actualbudget/actual-server
               tag: 26.5.2
@@ -56,7 +56,7 @@ spec:
                   name: actual-oidc-secret
 
     service:
-      *app:
+      *app :
         controller: *app
         ports:
           http:

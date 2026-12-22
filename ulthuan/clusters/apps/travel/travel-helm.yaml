@@ -30,7 +30,7 @@ spec:
   targetNamespace: *app
   values:
     controllers:
-      *app:
+      *app :
         containers:
           app:
             image:
@@ -51,7 +51,7 @@ spec:
                   name: travel-creds
 
     service:
-      *app:
+      *app :
         controller: *app
         ports:
           http:
