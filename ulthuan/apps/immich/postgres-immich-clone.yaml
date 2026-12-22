@@ -7,12 +7,8 @@ metadata:
 spec:
   containers:
     - env:
-        - name: POSTGRESQL_PORT_NUMBER
-          value: "5432"
-        - name: POSTGRESQL_VOLUME_DIR
-          value: /bitnami/postgresql
-        - name: PGDATA
-          value: /bitnami/postgresql/data
+        # Standard postgres env (ghcr.io/immich-app/postgres); the old
+        # bitnami-style POSTGRESQL_* vars are not used by this image.
         - name: POSTGRES_USER
           value: immich
         - name: POSTGRES_PASSWORD
@@ -25,25 +21,11 @@ spec:
             secretKeyRef:
               key: postgres-password
               name: immich-insight-clearance
-        - name: POSTGRES_DATABASE
+        - name: POSTGRES_DB
           value: immich
-        - name: POSTGRESQL_ENABLE_LDAP
-          value: "no"
-        - name: POSTGRESQL_ENABLE_TLS
-          value: "no"
-        - name: POSTGRESQL_LOG_HOSTNAME
-          value: "false"
-        - name: POSTGRESQL_LOG_CONNECTIONS
-          value: "false"
-        - name: POSTGRESQL_LOG_DISCONNECTIONS
-          value: "false"
-        - name: POSTGRESQL_PGAUDIT_LOG_CATALOG
-          value: "off"
-        - name: POSTGRESQL_CLIENT_MIN_MESSAGES
-          value: error
-        - name: POSTGRESQL_SHARED_PRELOAD_LIBRARIES
-          value: pgaudit
-      image: docker.io/tensorchord/pgvecto-rs:pg14-v0.2.0
+        - name: POSTGRES_INITDB_ARGS
+          value: --data-checksums
+      image: ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
       imagePullPolicy: IfNotPresent
       livenessProbe:
         exec:
@@ -96,7 +78,7 @@ spec:
           name: custom-init-scripts
         - mountPath: /dev/shm
           name: dshm
-        - mountPath: /bitnami/postgresql
+        - mountPath: /var/lib/postgresql
           name: data
         - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
           name: kube-api-access-b2c8f
