@@ -78,8 +78,13 @@ spec:
           name: custom-init-scripts
         - mountPath: /dev/shm
           name: dshm
-        - mountPath: /var/lib/postgresql
+        # Mount the PVC's data subdirectory directly at the image's VOLUME
+        # path /var/lib/postgresql/data (= default PGDATA). Mounting the PVC
+        # at the parent dir instead makes containerd seed an anonymous
+        # volume at the VOLUME path, which shadows the real data.
+        - mountPath: /var/lib/postgresql/data
           name: data
+          subPath: data
         - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
           name: kube-api-access-b2c8f
           readOnly: true
