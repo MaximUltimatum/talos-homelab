@@ -23,7 +23,7 @@ spec:
   chart:
     spec:
       chart: immich
-      version: "0.13.4"
+      version: "0.14.0"
       sourceRef:
         kind: HelmRepository
         name: immich-helm-repo
@@ -34,12 +34,16 @@ spec:
         containers:
           main:
             image:
-              tag: v2.6.1
+              tag: v3.4.3 # shared tag: server + machine-learning
             env:
               REDIS_HOSTNAME: '{{ printf "%s-valkey" .Release.Name }}'
               DB_HOSTNAME: "immich-labmouse"
               DB_USERNAME: "immich"
               DB_DATABASE_NAME: "immich"
+              # Required on v3.x: chart 0.14.0's default env var
+              # IMMICH_CONFIG_MACHINE_LEARNING_URLS is only honored on v4+.
+              # On v3 the ML URL comes from this legacy env var, so keep it.
+              # (On v4 it becomes a deprecated alias of the new var - still fine.)
               IMMICH_MACHINE_LEARNING_URL: '{{ printf "http://%s-machine-learning:3003" .Release.Name }}'
               DB_PASSWORD:
                 valueFrom:
