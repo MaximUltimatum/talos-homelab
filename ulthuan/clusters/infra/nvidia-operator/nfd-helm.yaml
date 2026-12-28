@@ -29,3 +29,6 @@ spec:
           # Only publish PCI labels; nvidia-device-plugin affinity matches
           # feature.node.kubernetes.io/pci-10de.present=true on GPU nodes.
           featureSources: [pci]
+        sources:
+          pci:
+            deviceLabelFields: [vendor]
