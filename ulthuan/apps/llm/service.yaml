@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: llm-vllm
+  namespace: llm
+spec:
+  selector:
+    app: vllm
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: tailscale-llm
+  namespace: llm
+  labels:
+    tailscale.com/proxy-class: "irish-eyes"
+  annotations:
+    tailscale.com/hostname: llm
+spec:
+  type: LoadBalancer
+  loadBalancerClass: tailscale
+  selector:
+    app: vllm
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
