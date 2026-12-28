@@ -24,11 +24,12 @@ spec:
           image: vllm/vllm-openai:v0.36.0
           imagePullPolicy: IfNotPresent
           args:
-            - "Qwen/Qwen3-8B"
+            - "Qwen/Qwen3-8B-AWQ"
             - "--served-model-name=qwen3-8b"
-            - "--revision=b968826d9c46dd6066d109eabc6255188de91218"
-            - "--tokenizer-revision=b968826d9c46dd6066d109eabc6255188de91218"
+            - "--revision=4da05a8edb55c6046cce958586c33b61da07bb79"
+            - "--tokenizer-revision=4da05a8edb55c6046cce958586c33b61da07bb79"
             - "--max-model-len=8192"
+            - "--max-num-seqs=32"
             - "--gpu-memory-utilization=0.90"
           env:
             - name: HF_HOME

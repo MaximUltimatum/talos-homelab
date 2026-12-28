@@ -19,7 +19,7 @@ metadata:
   labels:
     tailscale.com/proxy-class: "irish-eyes"
   annotations:
-    tailscale.com/hostname: llm
+    tailscale.com/hostname: chat
 spec:
   type: LoadBalancer
   loadBalancerClass: tailscale
