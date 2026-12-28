@@ -28,7 +28,7 @@ spec:
             - "--served-model-name=qwen3-8b"
             - "--revision=4da05a8edb55c6046cce958586c33b61da07bb79"
             - "--tokenizer-revision=4da05a8edb55c6046cce958586c33b61da07bb79"
-            - "--max-model-len=4096"
+            - "--max-model-len=6144"
             - "--max-num-seqs=16"
             - "--gpu-memory-utilization=0.74"
             - "--kv-cache-memory=1073741824"
