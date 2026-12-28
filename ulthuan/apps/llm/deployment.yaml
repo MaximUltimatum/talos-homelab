@@ -30,7 +30,6 @@ spec:
             - "--tokenizer-revision=4da05a8edb55c6046cce958586c33b61da07bb79"
             - "--max-model-len=8192"
             - "--max-num-seqs=32"
-            - "--gpu-memory-utilization=0.90"
           env:
             - name: HF_HOME
               value: /models
